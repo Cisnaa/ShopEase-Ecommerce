@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ecommerceapi.client/ecommerceapi.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="EcommerceApi.Server/EcommerceApi.Server.csproj" />
+</Solution>
